@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+:root {
+  --primary-color: #74aea8;
+  --background-color: #325158;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-padding-top: 9rem;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  color: #333;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  background-color: #74aea8;
+}
+
+ul {
+  list-style: none;
+  align-items: end;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+.bg-header {
+  background-color: var(--background-color);
+}
+
+nav {
+  height: 9rem;
+  background-color: #325158;
+}
+
+.nav-link {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.nav-link:hover,
+.nav-link:active {
+  color: #74aea8;
+}
+
+.navbar-brand {
+  font-size: 2.8rem;
+}
+
+.navbar-collapse {
+  z-index: 10000;
+  background-color: #325158;
+  padding-right: 1.2rem;
+}
+
+.demo {
+  z-index: 10;
+  max-height: 60%;
+}
+
+.carousel-caption {
+  top: 40rem;
+  bottom: auto;
+}
+
+.row {
+  text-align: center;
+  align-content: space-between;
+  background-color: #74aea8;
+  padding-top: 60px;
+}
+
+.grid-image {
+  max-width: 22%;
+  padding-bottom: 2rem;
+}
+
+.card-img {
+  padding: 1.5rem;
+  max-height: 50%;
+  border-radius: 10px 70px;
+}
+
+.card {
+  background-color: #325158;
+  padding: 2rem;
+}
+
+.card-title {
+  color: white;
+}
+
+.btn {
+  background-color: #74aea8;
+  color: #fff;
+  padding: 4px 12px;
+  font-size: 1.8rem;
+  border-radius: 4px;
+}
+
+.btn:hover,
+.btn:active {
+  color: #74aea8;
+}
+
+.collapse {
+  color: #fff;
+}
+
+.accordion {
+  padding: 7rem;
+}
+
+.accordion-button:not(.collapsed) {
+  color: #fff;
+  background-color: #325158;
+}
+
+.accordion-item {
+  background-color: #74aea8;
+}
+
+.accordion-button.collapsed {
+  background-color: #325158;
+  color: #fff;
+}
+
+.accordion-body {
+  font-size: 1.5rem;
+}
+
+.lead {
+  font-size: 2rem;
+}
+
+.col-sm-6 {
+  font-size: 5rem;
+  padding: 10rem;
+}
+
+.row-address {
+  padding-top: 30px;
+}
+
+.container-treenipankki {
+  margin-top: 8rem;
+}
