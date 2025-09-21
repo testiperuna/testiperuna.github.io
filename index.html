@@ -1,10 +1,349 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Page Title</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Coach L</title>
   </head>
   <body>
-    <h1>My First Heading</h1>
-    <p>My first paragraph.</p>
+    <!-- Navbar -->
+    <nav class="navbar sticky-top navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand text-white href="#">Coach L</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapsibleNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Etusivu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#demo">Karuselli</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#intro">Minusta</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#ruudukko" >Ruudukko</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#kortit">Kortit</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#haitari">Haitari</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#taulukko">Taulukko</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Carousel -->
+    <div id="demo" class="carousel slide" data-bs-ride="carousel">
+      <!-- Indicators/dots -->
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+
+      <!-- The slideshow/carousel -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="img/karuselli/ambitious-studio-rick-barrett-IXPKJcrOZCI-unsplash.jpg" class="img-fluid"
+            alt="dumbbells"
+            class="d-block"
+            style="width: 100%"
+          />
+          <div class="carousel-caption top-0 mt-4">
+            <h1>Onnistutaan yhdessä</h1>
+            <h3>Kuljen rinnallasi kohti parempaa hyvinvointia</h3>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="img/karuselli/victor-freitas-WvDYdXDzkhs-unsplash.jpg" class="img-fluid" alt="deadlift"
+            class="d-block"
+            style="width: 100%"
+          />
+          <div class="carousel-caption top-0 mt-4">
+            <h1>Onnistutaan yhdessä</h1>
+            <h3>Autan sinua löytämään täyden potentiaalisi</h3>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="img/karuselli/pexels-pixabay-416754.jpg" class="img-fluid"
+            alt="Gym"
+            class="d-block"
+            style="width: 100%"
+          />
+          <div class="carousel-caption top-0 mt-4">
+            <h1>Onnistutaan yhdessä</h1>
+            <h3>Tuen ja ohjaan sinua elämäntapamuutoksessa</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Left and right controls/icons -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#demo"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#demo"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- Separator -->
+     <div class="container">
+      <div class="row">
+      </div>
+    </div>
+
+
+    <!-- Introduction -->
+     <div class="container">
+      <div id="intro" class="row bg-white">
+      <div class="col-sm-4"><img src="img/profiili/sergio-kian-ZkgkTK_gfTg-unsplash.jpg" class="img-fluid mb-5" alt="ville"></div>
+      <div class="col-sm-8"><p class="fs-3">Hei! Olen Ville, kokenut personal trainer Etelä-Suomesta.</p><p class="fs-3">Olen jo vuosia auttanut erilaisia ihmisiä saavuttamaan tavoitteensa ja voimaan paremmin. Haluan auttaa myös Sinua!</p><p class="fs-3">Olen perustanut oman kuntokeskuksen Forssaan, ja kutsun Sinut mukaan tutustumaan kuntoilun saloihin!</p><p class="fs-3">Tarjoan yksilövalmennusta sekä ryhmämuotoisia bootcamp-valmennuksia, minkä lisäksi valmennan myös verkon välityksellä erityisesti ruokavalioasioissa.</p><p class="fs-3">Kuntokeskuksessani on laaja valikoima erilaisia laitteita ja opastan mielelläni niiden käytössä.</p><p class="fs-3">Tervetuloa tutustumaan!</p>
+      </div>
+    </div>
+    </div>
+
+    <!-- Grid -->
+  <div class="container">
+    <div id="ruudukko" class="row">
+      <div class="col-sm-3"> <img class="grid-image" src="img/grid/dumbbell (2).png" alt="Heart">
+        <div class="fs-2 pb-5">Terveyden edistäminen</div>
+      </div>
+      <div class="col-sm-3"><img class="grid-image" src="img/grid/healthy-heart.png" alt="healthy heart icon"><div class="fs-2 pb-5">Terveellinen ja monipuolinen ruokavalio</div>
+      </div>
+      <div class="col-sm-3"><img class="grid-image" src="img/grid/muscle.png" alt="muscle"> <div class="fs-2 pb-5">Kehonmuokkaus ja lihasten kasvattaminen</div>
+      </div>
+      <div class="col-sm-3"><img class="grid-image" src="img/grid/scales.png" alt="scales"> <div class="fs-2 pb-5">Painonhallinta</div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Cards -->
+<div class="container">
+  <div id="kortit" class="row">
+    <div class="col-sm-4">
+      <div class="card">
+        <div class="card-body">
+         <h1 class="card-title text-wrap">Yksilöt</h1>
+         <img class="card-img" src="img/cards/pexels-ivan-samkov-4164765.jpg" class="img-fluid" alt="dumbbells">
+         <button class= "btn" data-bs-toggle="collapse" data-bs-target="#mock">Lue lisää</button>
+        </div>
+          <div id="mock" class="collapse text-white fs-3">Tästä mentäisiin toisille sivuille mut nyt ei mennä</div>
+      </div>
+   </div>
+    <div class="col-sm-4">
+      <div class="card">
+        <div class="card-body">
+         <h1 class="card-title text-wrap">Pienryhmät</h1>
+         <img class="card-img" src="img/cards/samuel-girven-VJ2s0c20qCo-unsplash.jpg"  class="img-fluid" alt="dumbbells">
+          <button class="btn" data-bs-toggle="collapse" data-bs-target="#test">Lue lisää</button>
+        </div>
+          <div id="test" class="collapse text-white fs-3">Tästä mentäisiin toisille sivuille mut nyt ei mennä</div>
+      </div>
+    </div>
+      <div class="col-sm-4">
+      <div class="card">
+        <div class="card-body">
+          <h1 class="card-title text-wrap">Online</h1>
+          <img class="card-img" src="img/cards/tejj--1GI_FL-8Uw-unsplash.jpg" class="img-fluid" alt="dumbbells">
+          <button class="btn" data-bs-toggle="collapse" data-bs-target="#dummy">Lue lisää</button>
+        </div>
+          <div id="dummy" class="collapse text-white fs-3">Tästä mentäisiin toisille sivuille mut nyt ei mennä</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Accordion -->
+<div class="container-treenipankki">
+      <h1 class="text-center pb-1">Treenipankki</h1>
+    <p class="text-center fs-3 pt-1">Tarjoan asiakkailleni laajan treenikirjaston, joka sisältää suuren valikoiman erilaisia kuntosalitreeniliikkeitä kuvauksineen ja video-opastuksineen.</p>
+</div>
+<div class="container"> 
+  <div id="haitari" class="accordion"     id="accordionExample">
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingOne">
+        <button class="accordion-button fs-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+          Etuketjun liikkeet
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+        <div class="accordion-body text-dark">
+          Liikepankista löytyy paljon erilaisia etuketjuun kohdistettuja liikkeitä video-ohjeineen.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwo">
+        <button class="accordion-button collapsed fs-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+          Takaketjun liikkeet
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+        <div class="accordion-body text-dark">
+          Liikepankissa on laaja valikoima myös takaketjuun kohdistuvia liikkeitä video-opastuksineen.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThree">
+        <button class="accordion-button collapsed fs-2" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+          Koko vartalon liikkeet
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+        <div class="accordion-body text-dark">
+          Liikepankissa on laaja valikoima myös koko vartaloon kohdistuvia liikkeitä video-opastuksineen.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Table -->
+<div class="container-salilaitteet">
+  <h1 class="text-center">Saliltani löytyvät laitteet</h1>
+  <p class="text-center fs-3 pt-1" >Tästä taulukosta löydät kaikki salillani olevat laitteet ja lisätietoa niistä:</p></div>
+<div id="taulukko" class="container mt-3">
+  <div class="table-responsive fs-3">
+    <table class="table table-bordered">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Laitteen nimi</th>
+          <th>Laitteen valmistaja</th>
+          <th>Laitteen valmistusvuosi</th>
+          <th>Laitteen hankintavuosi</th>
+          <th>Laitteen kohdelihasryhmät</th>
+          <th>Lisäpainotyyppi</th>
+          <th>Painopakan koko</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Jalkaprässi</td>
+          <td>Lorem Ipsum</td>
+          <td>2019</td>
+          <td>2025</td>
+          <td>Alaraajat</td>
+          <td>Levypainot</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Polvenkoukistuslaite</td>
+          <td>Lorem Ipsum</td>
+          <td>2007</td>
+          <td>2025</td>
+          <td>Alaraajat</td>
+          <td>Painopakka</td>
+          <td>5 kg - 85 kg</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Penkki</td>
+          <td>Lorem Ipsum</td>
+          <td>2016</td>
+          <td>2025</td>
+          <td>Rinta</td>
+          <td>Levypainot</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Peck Deck</td>
+          <td>Lorem Ipsum</td>
+          <td>2008</td>
+          <td>2025</td>
+          <td>Rinta</td>
+          <td>Painopakka</td>
+          <td>5 kg - 85 kg</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Talja</td>
+          <td>Lorem Ipsum</td>
+          <td>2010</td>
+          <td>2025</td>
+          <td>Koko vartalo</td>
+          <td>Painopakka</td>
+          <td>2,5 kg - 85 kg</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="mt-auto">
+  <div class="container">
+    <div class="row-address text-center">
+      <div class=".col-6">
+        <h2>Coach L<br>Personal training- ja kuntokeskuspalvelut</Label></h2>
+        <p class="fs-3">Kuntokuja 6<br>00000 Forssa<br>040-1234567<br>coachl@sähköpostiosoite.com</p>
+      </div>
+    </div>
+    <hr class="mb-4">
+  <div class="container">
+    <div class="row-footer">
+      <div class="col-md-12 text-center">
+        <p class="fs-4">&copy; 2025 Coach L. Kaikki oikeudet pidätetään.</p>
+      </div>
+    </div>
+  </div>
+  </div>
+</footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
   </body>
 </html>
